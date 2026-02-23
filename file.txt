@@ -1,0 +1,4 @@
+This is a sample file used by the Node.js readFile example.
+You should see these lines printed when running `node app.js`.
+
+Line 3: Hello from file.txt
